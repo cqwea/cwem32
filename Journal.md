@@ -3,7 +3,7 @@ title: "Cwem32"
 github: ""
 description: "İts a awesome dev board that I build for fun "
 created_at: "2026-11-18"
-total_time: "8h 6m"
+total_time: "9h 6m"
 ---
 
 # November 18, 2026: İve set up easyeda2kicad 
@@ -29,3 +29,11 @@ So for cwem32 microcontroller I finished the schematics and now im excited to te
 ![](https://fabricate.hackclub-assets.com/ba513b2c3a5fd4d2bffb0962da3b418e243ca739f5348e43892a4ae8a5b07a22/image-png/Screenshot%202026-12-19%20at%2022.05.18.png)
 
 **Total time spent: 4h**
+
+# December 19, 2026: finished everything
+
+İ made and finished the github repository fully made the bom and readme and it turned out pretty nice so im going to ship now! this turns out nice im excited!
+
+![](https://fabricate.hackclub-assets.com/d844297f185964eedf178be9b5ddc375319ba8dbfe305ff14760aca7a424365e/image-png/Screenshot%202026-12-19%20at%2023.36.43.png)
+
+**Total time spent: 1h**
